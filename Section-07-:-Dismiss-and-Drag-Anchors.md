@@ -1,6 +1,6 @@
 ##  - 设定锚点（14'05"）
 
-> **Snap the card to different positions using  multiple conditions and operators in SwiftUI.**
+> ** Snap the card to different positions using  multiple conditions and operators in SwiftUI. **
 >
 > 在 SwiftUI 中使用多个条件和操作符将卡片置于不同位置
 
@@ -25,7 +25,7 @@
 Text("bottomState.height \n \(bottomState.height)").offset(y: -320)		// 监视相对高度位置，\n 是换行
 ```
 
-**注意：**这里的文本中间不要键入`⏎`，会报错的。
+** 注意： **这里的文本中间不要键入`⏎`，会报错的。
 
 ### 2. 确定动作的锚点
 
